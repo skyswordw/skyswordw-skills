@@ -1,0 +1,6 @@
+{
+  "name": "express-tracking",
+  "description": "Track courier shipments via Kuaidi100 and return concise Chinese logistics summaries.",
+  "version": "0.1.0",
+  "author": { "name": "skyswordw" }
+}

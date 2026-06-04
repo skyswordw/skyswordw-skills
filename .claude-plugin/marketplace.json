@@ -1,0 +1,22 @@
+{
+  "name": "skyswordw-skills",
+  "owner": {
+    "name": "skyswordw"
+  },
+  "plugins": [
+    {
+      "name": "tailscale-admin",
+      "source": "./plugins/tailscale-admin",
+      "description": "Manage a Tailscale tailnet through the v2 API — devices, keys, DNS, ACLs, services, logs — with dry-run previews and local secret loading.",
+      "version": "0.1.0",
+      "author": { "name": "skyswordw" }
+    },
+    {
+      "name": "express-tracking",
+      "source": "./plugins/express-tracking",
+      "description": "Track courier shipments via Kuaidi100 and return concise Chinese logistics summaries.",
+      "version": "0.1.0",
+      "author": { "name": "skyswordw" }
+    }
+  ]
+}

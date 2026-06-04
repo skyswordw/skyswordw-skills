@@ -1,0 +1,6 @@
+{
+  "name": "tailscale-admin",
+  "description": "Manage a Tailscale tailnet through the v2 API — devices, keys, DNS, ACLs, services, logs — with dry-run previews and local secret loading.",
+  "version": "0.1.0",
+  "author": { "name": "skyswordw" }
+}
