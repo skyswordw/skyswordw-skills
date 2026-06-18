@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Twitter Scraper"
+  short_description: "Use Xquik for X/Twitter data, MCP, webhooks, SDKs, and gated actions."
+  default_prompt: "Use the X Twitter Scraper skill to plan Xquik X/Twitter data workflows with REST API, MCP, webhooks, SDKs, and confirmation-gated actions while keeping API keys local."
