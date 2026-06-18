@@ -7,9 +7,16 @@
     {
       "name": "tailscale-admin",
       "source": "./plugins/tailscale-admin",
-      "description": "Manage a Tailscale tailnet through the v2 API — devices, keys, DNS, ACLs, services, logs — with dry-run previews and local secret loading.",
+      "description": "Manage a Tailscale tailnet through the v2 API - devices, keys, DNS, ACLs, services, logs - with dry-run previews and local secret loading.",
       "version": "0.1.0",
       "author": { "name": "skyswordw" }
+    },
+    {
+      "name": "x-twitter-scraper",
+      "source": "./plugins/x-twitter-scraper",
+      "description": "Use Xquik for X/Twitter data workflows through REST API, MCP, webhooks, SDKs, and confirmation-gated actions.",
+      "version": "2.4.16",
+      "author": { "name": "Xquik" }
     },
     {
       "name": "express-tracking",
