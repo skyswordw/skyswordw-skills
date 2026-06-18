@@ -17,8 +17,8 @@ Source truth:
 
 ## Required Setup
 
-- Provide an Xquik API key via the installed plugin user config or `XQUIK_API_KEY`.
-- Keep API keys in local environment, keychain, or plugin config only.
+- Provide an Xquik API key via `XQUIK_API_KEY` or a local, git-ignored `.env.local`.
+- Keep API keys in local environment, keychain, or local env files only.
 - Do not paste credentials into tracked files, prompts, PRs, issues, or logs.
 
 ## Workflow
